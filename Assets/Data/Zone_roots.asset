@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 027abc4bd58ef454fab6da26ecf1865a, type: 3}
+  m_Name: Zone_roots
+  m_EditorClassIdentifier: Assembly-CSharp::ZoneStyle
+  zoneName: "\u0422\u0438\u0445\u0438\u0435 \u041A\u043E\u0440\u043D\u0438"
+  subtitle: "\u041F\u0435\u0440\u0432\u0430\u044F \u0437\u043E\u043D\u0430"
+  background: {r: 0.03, g: 0.07, b: 0.08, a: 1}
+  ambientLight: {r: 1, g: 1, b: 1, a: 1}
+  ambientIntensity: 1
+  dustColor: {r: 0.21, g: 0.94, b: 1, a: 0.5}
+  dustRate: 10
+  music: {fileID: 8300000, guid: 9346a0206ee604acbb4d56a801de503a, type: 3}
+  ambience: {fileID: 8300000, guid: 99d03aab107014d2488d1a1d94a7979f, type: 3}

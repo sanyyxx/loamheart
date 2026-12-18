@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: shooter_windup
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: a4873bcf9be794b56a1bb596222b7783, type: 3}
+  - {fileID: 21300000, guid: 88dc475c88b2647de803baf7b950f9b3, type: 3}
+  - {fileID: 21300000, guid: bd89766e9c1d74e18a80ff6577e62dfd, type: 3}
+  - {fileID: 21300000, guid: 5d23e215b6985479fa03bf2a2726e35b, type: 3}
+  - {fileID: 21300000, guid: 8cf8b1853a3784cfeb6def66ce4b8843, type: 3}
+  - {fileID: 21300000, guid: 803c71cccf7904948b9806ea0d8edc10, type: 3}
+  - {fileID: 21300000, guid: eb98ffaadc0a9443ab991946af4c9146, type: 3}
+  - {fileID: 21300000, guid: 0872b0cd640c54f64b3cb47358240448, type: 3}
+  - {fileID: 21300000, guid: 9f990a2bc9bc34bacaffa0fac3692b3c, type: 3}
+  - {fileID: 21300000, guid: 19c71756c095c4a13a53d7eeebaebc63, type: 3}
+  - {fileID: 21300000, guid: 7bfff2defa4584ffc8fc78e59ba4dfbc, type: 3}
+  - {fileID: 21300000, guid: 445a9cd73d7cb40998bddc311adc5ab6, type: 3}
+  fps: 20
+  loop: 0

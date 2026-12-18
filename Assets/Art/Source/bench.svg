@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" width="220" height="140">
+  <!-- Скамейка: каменная плита на ножках-корнях и светящийся гриб-фонарь рядом. -->
+  <defs>
+    <radialGradient id="lamp" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#C8F3FF"/>
+      <stop offset="1" stop-color="#5BBCE0"/>
+    </radialGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#9EE6FF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#9EE6FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5E7286"/>
+      <stop offset="1" stop-color="#324252"/>
+    </linearGradient>
+  </defs>
+
+  <!-- гриб-фонарь -->
+  <circle cx="190" cy="66" r="34" fill="url(#lampGlow)"/>
+  <path d="M186 132 C 186 110, 188 90, 190 78 L 196 78 C 196 92, 196 112, 198 132 Z" fill="#7A8696" stroke="#0B0F14" stroke-width="2.6"/>
+  <path d="M172 80 C 172 62, 184 54, 193 54 C 204 54, 214 62, 214 80 C 204 84, 182 84, 172 80 Z" fill="url(#lamp)" stroke="#0B0F14" stroke-width="2.6"/>
+
+  <!-- ножки-корни -->
+  <g fill="#2B3540" stroke="#0B0F14" stroke-width="3" stroke-linejoin="round">
+    <path d="M30 86 C 30 104, 24 120, 14 134 L 40 134 C 44 120, 50 104, 52 88 Z"/>
+    <path d="M128 86 C 128 104, 134 120, 144 134 L 118 134 C 114 120, 108 104, 106 88 Z"/>
+  </g>
+  <!-- спинка -->
+  <path d="M22 70 C 20 44, 30 28, 46 26 L 112 26 C 128 28, 138 44, 136 70 Z" fill="#3A4A5A" stroke="#0B0F14" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M40 40 C 60 34, 100 34, 120 40" stroke="#6F8498" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- резной узор -->
+  <g stroke="#9EE6FF" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M60 56 C 66 46, 74 46, 79 54 C 84 46, 92 46, 98 56"/>
+  </g>
+  <!-- сиденье -->
+  <path d="M12 72 L 146 72 C 152 72, 154 80, 150 86 L 8 86 C 4 80, 6 72, 12 72 Z" fill="url(#stone)" stroke="#0B0F14" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- мох -->
+  <path d="M10 74 C 20 66, 34 68, 42 74 Z" fill="#45584A" stroke="#0B0F14" stroke-width="2"/>
+  <path d="M110 74 C 120 68, 136 68, 146 74 Z" fill="#45584A" stroke="#0B0F14" stroke-width="2"/>
+</svg>

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: land
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: 381a14a442464435e9403f37a2b48fac, type: 3}
+  - {fileID: 21300000, guid: fe9eba2683bda4b3bb056d728638b928, type: 3}
+  - {fileID: 21300000, guid: 55045e768da8243d68386a09e4de5582, type: 3}
+  - {fileID: 21300000, guid: fb0df8aec3d1a411c87677464bac828d, type: 3}
+  - {fileID: 21300000, guid: 0115a70c020584d978a5860cf31abafe, type: 3}
+  - {fileID: 21300000, guid: 6eb14011078e4434baa6564a48a0d132, type: 3}
+  - {fileID: 21300000, guid: eb4551397ea164305aeef70549b68c1a, type: 3}
+  - {fileID: 21300000, guid: d8d32121121da4b29bee90c8fcfeabdd, type: 3}
+  - {fileID: 21300000, guid: 6d7e22604b34049109da00affec4f5c3, type: 3}
+  fps: 30
+  loop: 0

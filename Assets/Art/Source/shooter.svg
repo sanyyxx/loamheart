@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 150" width="130" height="150">
+  <!-- Плевун: гриб-стрелок. Плюётся спорами изо рта на ножке. Смотрит вправо. -->
+  <defs>
+    <linearGradient id="stalk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4E5866"/>
+      <stop offset="0.6" stop-color="#7A8696"/>
+      <stop offset="1" stop-color="#5A6474"/>
+    </linearGradient>
+    <radialGradient id="cap" cx="45%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#4A3F5E"/>
+      <stop offset="1" stop-color="#241E30"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#D9BDFF"/>
+      <stop offset="1" stop-color="#A57AE8"/>
+    </radialGradient>
+    <radialGradient id="mouth" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F2E6FF"/>
+      <stop offset="0.5" stop-color="#C9A0FF"/>
+      <stop offset="1" stop-color="#3A2A55"/>
+    </radialGradient>
+  </defs>
+
+  <!-- корни у основания -->
+  <g stroke="#0B0F14" stroke-width="2.6" fill="#3A4250" stroke-linejoin="round">
+    <path d="M40 140 C 30 142, 20 146, 12 148 L 48 148 Z"/>
+    <path d="M86 140 C 98 142, 108 146, 118 148 L 80 148 Z"/>
+  </g>
+  <!-- ножка -->
+  <path d="M44 72 C 40 100, 38 126, 36 148 L 94 148 C 92 126, 90 100, 86 72 Z"
+        fill="url(#stalk)" stroke="#0B0F14" stroke-width="3.2" stroke-linejoin="round"/>
+  <g stroke="#3E4652" stroke-width="1.6" fill="none">
+    <path d="M52 84 C 50 104, 50 124, 48 144"/><path d="M78 84 C 80 104, 80 124, 82 144"/>
+  </g>
+  <!-- рот -->
+  <ellipse cx="80" cy="104" rx="10" ry="12" fill="url(#mouth)" stroke="#0B0F14" stroke-width="2.6"/>
+
+  <!-- шляпка -->
+  <path d="M6 76 C 6 40, 34 12, 65 12 C 96 12, 124 40, 124 76 C 108 82, 22 82, 6 76 Z"
+        fill="url(#cap)" stroke="#0B0F14" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- пластинки под шляпкой -->
+  <path d="M12 78 C 40 86, 90 86, 118 78" stroke="#0B0F14" stroke-width="2" fill="none"/>
+  <!-- светящиеся пятна -->
+  <circle cx="40" cy="44" r="7" fill="url(#spot)"/>
+  <circle cx="70" cy="30" r="5.4" fill="url(#spot)"/>
+  <circle cx="96" cy="50" r="6.4" fill="url(#spot)"/>
+  <circle cx="58" cy="60" r="3.6" fill="url(#spot)"/>
+  <circle cx="108" cy="68" r="3" fill="url(#spot)"/>
+  <path d="M22 50 C 28 34, 40 24, 54 20" stroke="#6A5D84" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

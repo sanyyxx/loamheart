@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73df1def65f3f497f9e97f219c687a1d, type: 3}
+  m_Name: enemy_hurt
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEvent
+  clips:
+  - {fileID: 8300000, guid: f3e34d81411c5456ab56dc225050125b, type: 3}
+  - {fileID: 8300000, guid: f365b94dc9b834f5699b8694a60ee580, type: 3}
+  - {fileID: 8300000, guid: b7bc15d77c57044758e507390f386e1d, type: 3}
+  - {fileID: 8300000, guid: 3ee1ca589742744a28206e81c073483e, type: 3}
+  - {fileID: 8300000, guid: f1649042caa3c416496cf1a851daf97a, type: 3}
+  volume: 0.6
+  pitch: {x: 0.95, y: 1.15}
+  minInterval: 0.06

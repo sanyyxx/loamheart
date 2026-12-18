@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loamheart: превью игры</title>
+<meta name="claude:search" content="Играбельное превью рисованной 2D-метроидвании Loamheart в стиле карандаша и чернил. Светящийся дух проходит связную систему пещер: подъём от скамейки, колодец, галерею с корнями-мостами, Большую пещеру со сталагмитами, тайную камеру с семенем жизни и короткий путь через корневую дверь, а затем сражается с боссом-пнём на арене, где уступы и висячий узел дают тактическое преимущество. Ниже галерея всех кадровых анимаций героя, врагов и босса.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#03060B;--panel:#0A1520;--line:#15303F;--ink:#E2F1F6;--dim:#86A9B8;--cyan:#36F0FF;--ember:#FF4E12;--mag:#E25CFF;--warm:#FFB238}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.title{font-family:"Cormorant SC",Georgia,serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px)}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:8px}
+p{margin:0}
+.band{padding:clamp(22px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header p{color:var(--dim);margin-top:10px;max-width:72ch}
+code{font-size:.9em;color:#9FD6E2}
+
+/* ---------- экран ---------- */
+.screen{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#02050A;box-shadow:0 0 0 1px var(--line),0 30px 90px -30px #000;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.screen.active{cursor:default;box-shadow:0 0 0 2px rgba(54,240,255,.45),0 30px 90px -30px #000}
+.stage{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;overflow:hidden}
+.layer{position:absolute;left:0;top:0;will-change:transform}
+.layer img{position:absolute;left:0;top:0;display:block;user-select:none;-webkit-user-drag:none}
+.spr,.obj{position:absolute;left:0;top:0;background-repeat:no-repeat;pointer-events:none}
+.obj{transition:opacity .4s}
+.flash{animation:flash .14s linear}
+@keyframes flash{0%{filter:brightness(3) saturate(.4)}100%{filter:none}}
+canvas.fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 78% 72% at 50% 50%,transparent 52%,rgba(0,0,0,.78) 100%)}
+.fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;transition:opacity .35s}
+.fade.on{opacity:1}
+
+.hud{position:absolute;left:30px;top:18px;display:flex;align-items:center;gap:6px;transition:opacity .5s}
+.vessel{position:relative;width:172px;height:172px;flex:none}
+.vessel img,.vessel .vfill{position:absolute;inset:0;width:172px;height:172px}
+.vessel .vfill{transition:clip-path .35s cubic-bezier(.3,1.3,.6,1)}
+.vessel.ready .vfill{animation:soulpulse 1.6s ease-in-out infinite}
+@keyframes soulpulse{50%{filter:brightness(1.35) drop-shadow(0 0 10px rgba(54,240,255,.8))}}
+.masks{display:flex;gap:0;margin-top:-14px}
+.masks img{width:60px;height:65px;display:block}
+.masks img.hit{animation:seedhit .55s ease-out}
+.masks img.grow{animation:seedgrow .5s cubic-bezier(.3,1.6,.6,1)}
+@keyframes seedhit{0%{transform:scale(1.35);filter:brightness(3)}20%{transform:translateX(-5px) rotate(-8deg)}40%{transform:translateX(5px) rotate(6deg)}60%{transform:translateX(-3px)}100%{transform:none;filter:none}}
+@keyframes seedgrow{0%{transform:scale(.2);filter:brightness(3)}100%{transform:none;filter:none}}
+.zone{position:absolute;left:0;right:0;top:250px;text-align:center;opacity:0;pointer-events:none}
+.zone.show{animation:title 4.6s ease-in-out forwards}
+@keyframes title{0%{opacity:0}18%,70%{opacity:1}100%{opacity:0}}
+.zone .title{font-size:92px;font-weight:700;letter-spacing:4px;color:#F2FBFF;text-shadow:0 0 34px rgba(54,240,255,.35),0 3px 0 #000,0 0 2px #000}
+.zone .sub{font:600 30px "Cormorant SC",serif;letter-spacing:5px;color:#A6C8D4;margin-top:2px;text-shadow:0 2px 0 #000}
+.zone img{display:block;margin:-6px auto -10px;width:520px}
+.bossbar{position:absolute;left:300px;width:1000px;bottom:26px;text-align:center;opacity:0;transition:opacity .6s}
+.bossbar.on{opacity:1}
+.bossbar .name{font:700 38px "Cormorant SC",serif;letter-spacing:3px;color:#FFE3D0;margin-bottom:-14px;text-shadow:0 0 18px rgba(255,78,18,.45),0 2px 0 #000}
+.bossbar .frame{position:relative;width:1000px;height:107px;background:url(ui/bossbar.webp) 0 0/100% 100% no-repeat}
+.bossbar .track{position:absolute;left:8.04%;right:8.04%;top:46.7%;height:15%;overflow:hidden}
+.bossbar .lag,.bossbar .fill{position:absolute;left:0;top:0;bottom:0;width:100%}
+.bossbar .lag{background:#FFE3D0;transition:width .8s .25s}
+.bossbar .fill{background:linear-gradient(#FF8A2A,#C21E06);transition:width .12s}
+.toast{position:absolute;left:0;right:0;top:170px;text-align:center;font:700 52px "Cormorant SC",serif;letter-spacing:2px;color:#FFE7A0;text-shadow:0 0 26px rgba(255,138,42,.5),0 3px 0 #000;opacity:0;transition:opacity .5s;pointer-events:none}
+.toast.on{opacity:1}
+.tip{position:absolute;left:0;top:0;height:62px;line-height:60px;font:700 30px "Cormorant SC",serif;letter-spacing:1px;color:#E2F1F6;text-shadow:0 2px 0 #000;border-style:solid;border-width:0 45px;border-image:url(ui/prompt.webp) 0 70 fill/0 45px;padding:0 8px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .25s}
+.tip.on{opacity:1}
+.play{position:absolute;right:48px;top:44px;font:600 24px "Alegreya Sans",sans-serif;color:#EAF7FB;background:rgba(2,6,10,.75);border:1px solid #1E5A70;border-radius:999px;padding:10px 24px;pointer-events:none;transition:opacity .3s}
+.screen.active .play{opacity:0}
+
+/* ---------- титульный экран, пауза, настройки ---------- */
+.menu,.pause{position:absolute;inset:0;transition:opacity .6s}
+.menu{background:#02060A;overflow:hidden}
+.menu.off,.pause.off{opacity:0;pointer-events:none}
+.mlayer{position:absolute;left:-80px;top:-45px;width:1760px;height:990px;will-change:transform}
+.mlayer img{display:block;width:1760px;height:990px}
+.menu canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.menu .logo{position:absolute;left:84px;top:64px;width:760px;animation:logoin 2.4s ease-out both}
+@keyframes logoin{0%{opacity:0;filter:blur(8px) brightness(2)}100%{opacity:1;filter:none}}
+.menu .logo.glow{animation:logoin 2.4s ease-out both,logoglow 5s 2.4s ease-in-out infinite}
+@keyframes logoglow{50%{filter:drop-shadow(0 0 18px rgba(54,240,255,.35))}}
+.items{position:absolute;display:flex;flex-direction:column;align-items:center}
+.menu .items{left:146px;width:600px;top:420px;animation:itemsin 1.4s 1s ease-out both}
+@keyframes itemsin{0%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:none}}
+.items button{all:unset;position:relative;font:600 44px "Cormorant SC",serif;letter-spacing:3px;color:#8FB9BC;padding:4px 30px;cursor:pointer;
+  text-shadow:0 2px 0 #000;transition:color .2s,text-shadow .2s;white-space:nowrap}
+.items button.sel{color:#F2FFFF;text-shadow:0 0 22px rgba(54,240,255,.65),0 2px 0 #000}
+.items button[disabled]{color:#3C5A60;cursor:default}
+.items button .val{color:#36F0FF;margin-left:14px}
+.items .cur{position:absolute;width:102px;height:54px;background:url(ui/cursor.webp) 0 0/816px 54px no-repeat;pointer-events:none;transition:top .15s ease-out,left .15s ease-out}
+.items .cur.r{transform:scaleX(-1)}
+@media (prefers-reduced-motion:reduce){.menu .logo,.menu .logo.glow,.menu .items,.hglow{animation:none}}
+.mhint{position:absolute;left:0;right:0;bottom:26px;text-align:center;font:500 22px "Alegreya Sans",sans-serif;color:#6E9AA2;letter-spacing:1px}
+.pause{background:radial-gradient(ellipse at 50% 50%,rgba(2,6,10,.55),rgba(0,0,0,.88))}
+.panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:700px;padding:0 30px 8px;border-style:solid;border-width:90px;
+  border-image:url(ui/frame.webp) 150 fill/90px;text-align:center}
+.panel h3{font:700 54px "Cormorant SC",serif;letter-spacing:4px;color:#F2FBFF;text-shadow:0 0 24px rgba(54,240,255,.35),0 2px 0 #000}
+.panel img.div{display:block;width:420px;margin:-4px auto 8px}
+.panel .items{position:relative}
+.panel .ptext{font:500 24px/1.45 "Alegreya Sans",sans-serif;color:#A6C8D4;max-width:640px;margin:4px auto 16px}
+.panel .ctl{display:grid;grid-template-columns:auto auto;gap:4px 18px;justify-content:center;text-align:left;margin-top:14px;font-size:22px}
+.panel .ctl b{color:#F2FBFF;text-align:right;font-weight:700}
+.hglow{position:absolute;left:820px;top:193px;width:560px;height:560px;border-radius:50%;mix-blend-mode:screen;pointer-events:none;
+  background:radial-gradient(circle,rgba(220,255,255,.55),rgba(54,240,255,.2) 32%,rgba(54,240,255,0) 68%);animation:heartbeat 3.4s ease-in-out infinite}
+@keyframes heartbeat{0%,100%{opacity:.55;transform:scale(.9)}12%{opacity:1;transform:scale(1.04)}24%{opacity:.7}36%{opacity:.95;transform:scale(1)}}
+.mvig{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(1,4,8,.72),rgba(1,4,8,.25) 42%,transparent 60%),radial-gradient(ellipse at 62% 45%,transparent 50%,rgba(0,0,0,.6))}
+.pbtn{all:unset;position:absolute;right:40px;top:34px;width:58px;height:58px;border-radius:50%;text-align:center;font:700 26px/58px "Cormorant SC",serif;color:#CFEFF2;
+  background:rgba(2,6,10,.7);box-shadow:0 0 0 2px #05060A,0 0 0 4px #4E7C84;cursor:pointer;opacity:.75;transition:opacity .2s}
+.pbtn:hover{opacity:1}
+.screen:not(.active) .pbtn{opacity:0}
+
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+button{font:600 16px "Alegreya Sans",sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:0 20px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:#0E2A38;border-color:var(--cyan);color:#fff}
+button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.keys{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;color:var(--dim);font-size:15px}
+kbd{font:600 14px "Alegreya Sans",sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:1px 8px}
+.pad{display:none;gap:10px;margin-top:12px;justify-content:space-between;user-select:none;-webkit-user-select:none}
+.pad div{display:flex;gap:8px;flex-wrap:wrap}
+.pad button{min-width:58px;min-height:56px;padding:0 12px;touch-action:none}
+@media (hover:none),(max-width:700px){.pad{display:flex}.keys{display:none}}
+
+/* анимации */
+.group{margin-top:26px}
+.group h3{font-size:22px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.group h3 span{font:500 15px "Alegreya Sans",sans-serif;color:var(--dim)}
+.anims{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr));gap:10px;margin-top:10px}
+.anim{background:radial-gradient(ellipse at 50% 78%,#0F2633,#050B12 72%);border:1px solid var(--line);border-radius:12px;padding:6px 6px 10px;text-align:center}
+.anim .box{height:140px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.anim .spr{position:relative}
+.anim b{display:block;font-size:15px;margin-top:4px}
+.anim span{color:var(--dim);font-size:13px}
+.big{font:700 clamp(36px,5vw,52px)/1 "Cormorant SC",serif;color:var(--cyan)}
+
+/* стиль */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;margin-top:18px}
+.sw{display:flex;border-radius:10px;overflow:hidden;height:62px;margin-top:8px}
+.sw div{flex:1;display:flex;align-items:flex-end;padding:6px;font-size:13px;color:rgba(255,255,255,.85)}
+.sw div.lt{color:rgba(0,0,0,.7)}
+.pal h3{font-size:18px;margin-top:16px}
+ul.list{margin:10px 0 0;padding-left:1.2em;color:#B8D2DC}
+ul.list li{margin:6px 0}
+footer.band{color:var(--dim);font-size:15px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){.zone.show{animation:none;opacity:0}}
+</style>
+</head>
+<body>
+
+<header class="band"><div class="wrap">
+  <h1>Loamheart</h1>
+  <p>Играбельное превью: настоящий уровень из ассетов проекта. От скамейки вверх по расщелине, через колодец и галерею с корнями-мостами в Большую пещеру, оттуда к арене Хранителя. Внизу — тайная камера с семенем жизни и туннель с дверью, которую можно сломать только с одной стороны. Кликните по сцене, выберите «Начать»; Esc — пауза и настройки, у скамейки игра сохраняется.</p>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="screen" id="screen" aria-label="Игровая сцена">
+    <div class="stage" id="stage">
+      <div class="layer" id="far"><img id="farImg" alt=""></div>
+      <div class="layer" id="mid"><img id="midImg" alt=""></div>
+      <div class="layer" id="world"><img id="terrain" alt=""></div>
+      <div class="layer" id="fgl"></div>
+      <canvas class="fx" id="fx" width="1600" height="900"></canvas>
+      <div class="vignette"></div>
+
+      <div class="hud" id="hud" aria-hidden="true">
+        <div class="vessel" id="vessel"><img src="ui/vessel_back.webp" alt=""><div class="vfill" id="vfill"><img src="ui/vessel_fill.webp" alt=""></div><img src="ui/vessel_frame.webp" alt=""></div>
+        <div class="masks" id="masks"></div>
+      </div>
+      <div class="zone" id="zone">
+        <div class="title" id="zoneTitle">Тихие Корни</div>
+        <img src="ui/divider.webp" alt="">
+        <div class="sub" id="zoneSub">Первая зона</div>
+      </div>
+      <div class="toast" id="toast"></div>
+      <div class="tip" id="tip">↑ Отдохнуть</div>
+      <div class="bossbar" id="bossbar">
+        <div class="name">Хранитель Корней</div>
+        <div class="frame"><div class="track"><div class="lag" id="bossLag"></div><div class="fill" id="bossFill"></div></div></div>
+      </div>
+      <div class="play">Кликните по сцене — и играйте</div>
+      <button class="pbtn" id="pbtn" type="button" aria-label="Пауза">II</button>
+
+      <div class="menu" id="menu">
+        <div class="mlayer" id="mFar"><img src="ui/menu_far.webp" alt=""></div>
+        <div class="mlayer" id="mMid"><img src="ui/menu_mid.webp" alt=""><div class="hglow"></div></div>
+        <canvas id="mfx" width="1600" height="900"></canvas>
+        <div class="mlayer" id="mFg"><img src="ui/menu_fg.webp" alt=""></div>
+        <div class="mlayer" id="mHero"></div>
+        <div class="mvig"></div>
+        <img class="logo glow" src="ui/logo.webp" alt="Loamheart — what the roots remember">
+        <div class="items" id="mitems"></div>
+        <div class="mhint">↑ ↓ — выбор · Пробел или Enter — подтвердить · Esc — назад</div>
+      </div>
+
+      <div class="pause off" id="pause">
+        <div class="panel"><h3 id="ptitle">Пауза</h3><img class="div" src="ui/divider.webp" alt=""><div class="ptext" id="ptext" hidden></div><div class="items" id="pitems"></div></div>
+      </div>
+      <div class="fade" id="fade"></div>
+    </div>
+  </div>
+
+  <div class="bar">
+    <button id="b-roots" aria-pressed="true">Тихие Корни</button>
+    <button id="b-ash" aria-pressed="false">Арена Хранителя</button>
+  </div>
+  <div class="keys">
+    <span><kbd>←</kbd> <kbd>→</kbd> бег</span>
+    <span><kbd>Пробел</kbd> прыжок, ещё раз в воздухе — двойной</span>
+    <span>у стены держите к ней — скольжение, <kbd>Пробел</kbd> — прыжок от стены</span>
+    <span><kbd>X</kbd> удар, с <kbd>↑</kbd> или <kbd>↓</kbd> — вверх или вниз (отскок)</span>
+    <span><kbd>Shift</kbd> рывок</span>
+    <span><kbd>H</kbd> держать — лечение</span>
+    <span><kbd>↑</kbd> у скамейки — отдых</span>
+  </div>
+  <div class="pad" id="pad">
+    <div><button data-k="l" aria-label="Влево">←</button><button data-k="r" aria-label="Вправо">→</button><button data-k="u" aria-label="Вверх">↑</button><button data-k="d" aria-label="Вниз">↓</button></div>
+    <div><button data-k="h">Лечение</button><button data-k="s">Рывок</button><button data-k="a">Удар</button><button data-k="j">Прыжок</button></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:#050B12"><div class="wrap">
+  <div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between">
+    <div><h2>Анимации</h2>
+    <p style="color:var(--dim);max-width:64ch">Все кадры в одном стиле: дрожащий от руки контур, штриховка карандашом с теневой стороны, зерно бумаги. Контур меняется раз в пару кадров, как в рисованной анимации.</p></div>
+    <div><div class="big" id="total"></div><span style="color:var(--dim)">кадров в игре</span></div>
+  </div>
+  <div id="groups"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="two">
+    <div>
+      <h2>Палитра</h2>
+      <p style="color:var(--dim)">Глубокие тёмные тона, насыщенные середины и яркие источники света. У каждой зоны свой акцент.</p>
+      <div id="pals"></div>
+    </div>
+    <div>
+      <h2>Что из этого есть в Unity</h2>
+      <ul class="list">
+        <li>Карта рисуется буквами в <code>Tools/levels/*.txt</code>, из неё генерируются рельеф и данные. В Unity уровень собирает команда <b>Tools → Корни → Построить уровень</b>: рельеф, фоны с параллаксом, коллайдеры, тонкие корни, шипы, двери, семена жизни, ворота арены и границы камеры.</li>
+        <li>Корневая дверь (<code>BreakableWall</code>) ломается только с одной стороны и запоминает, что открыта. Печать за боссом снимается победой.</li>
+        <li>Скольжение по стенам и прыжок от стены — в <code>PlayerController</code>, скорости и высота прыжка те же, что здесь.</li>
+        <li>Анимации героя подключает <code>HeroAnimator</code>, врагов и босса — <code>EnemyAnimator</code> с готовыми пресетами.</li>
+        <li>Интерфейс — те же картинки из <code>Assets/Art/UI</code>: титульный экран с параллаксом, сосуд души, семена здоровья, курсор-корешки, рамки 9-slice. Меню и HUD собирает <b>Tools → Корни → Интерфейс</b>, настройки хранит <code>GameSettings</code>.</li>
+        <li>Весь арт пересобирается скриптами из <code>Tools/</code>, палитра правится в одном файле.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  Кадры: <code>Assets/Art/Anim</code> · уровень: <code>Assets/Art/Level</code> · стиль и палитра: <code>Tools/style.py</code>
+</div></footer>
+
+<script src="anim/clips.js"></script>
+<script src="level/levels.js"></script>
+<script src="sfx/manifest.js" onerror="window.SFX=null"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

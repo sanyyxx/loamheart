@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <!-- Огонёк: дух света в капюшоне из листьев. Смотрит вправо. Ноги внизу (y≈152). -->
+  <defs>
+    <radialGradient id="core" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#C8F3FF"/>
+      <stop offset="0.8" stop-color="#9EE6FF"/>
+      <stop offset="1" stop-color="#4FB4DA"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#9EE6FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9EE6FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34433A"/>
+      <stop offset="1" stop-color="#1F2A24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- шлейф искр -->
+  <g fill="#9EE6FF">
+    <circle cx="34" cy="104" r="3" opacity="0.8"/>
+    <circle cx="22" cy="96" r="2.2" opacity="0.55"/>
+    <circle cx="14" cy="110" r="1.6" opacity="0.4"/>
+    <circle cx="28" cy="120" r="1.8" opacity="0.5"/>
+  </g>
+
+  <!-- ножки-корешки -->
+  <g stroke="#0B0F14" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M70 126 C 68 136, 64 144, 62 151"/>
+    <path d="M90 126 C 92 136, 96 144, 99 151"/>
+  </g>
+  <g stroke="#2A3A32" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M70 126 C 68 136, 64 144, 62 151"/>
+    <path d="M90 126 C 92 136, 96 144, 99 151"/>
+  </g>
+
+  <!-- задний лист капюшона (откинут назад) -->
+  <path d="M74 48 C 58 26, 30 18, 10 28 C 26 30, 40 38, 48 50 C 36 46, 26 48, 18 56 C 36 54, 52 58, 62 66 Z"
+        fill="#3F5246" stroke="#0B0F14" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M66 54 C 50 40, 32 32, 16 30" stroke="#6E8270" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+  <!-- тело-плащ из коры -->
+  <path d="M80 40 C 112 42, 124 76, 118 106 C 114 128, 98 136, 80 136 C 60 136, 46 128, 44 106 C 40 76, 50 42, 80 40 Z"
+        fill="url(#cloak)" stroke="#0B0F14" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- фактура коры -->
+  <g stroke="#141C18" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M54 92 C 52 104, 54 116, 60 126"/>
+    <path d="M62 112 C 62 120, 64 126, 68 132"/>
+    <path d="M112 114 C 110 122, 106 128, 100 132"/>
+  </g>
+  <path d="M60 50 C 54 60, 50 72, 50 86" stroke="#4E6456" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+  <!-- передний лист капюшона: козырёк, загнутый вперёд над лицом -->
+  <path d="M58 50 C 74 30, 108 28, 128 44 C 138 52, 142 62, 140 70 C 134 62, 124 58, 116 58 C 122 62, 126 68, 126 74 C 116 64, 100 58, 84 58 C 74 58, 64 60, 56 64 Z"
+        fill="#4A5E50" stroke="#0B0F14" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 56 C 84 44, 110 42, 134 60" stroke="#7E9480" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <g stroke="#7E9480" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.8">
+    <path d="M86 49 L 82 58"/><path d="M104 47 L 104 58"/><path d="M120 52 L 124 60"/>
+  </g>
+
+  <!-- сияние ядра -->
+  <circle cx="92" cy="88" r="40" fill="url(#halo)"/>
+  <!-- проём лица -->
+  <ellipse cx="91" cy="88" rx="24" ry="26" fill="#0A0F13" stroke="#0B0F14" stroke-width="2"/>
+  <!-- светящееся ядро -->
+  <circle cx="92" cy="89" r="17" fill="url(#core)"/>
+  <!-- глаза -->
+  <ellipse cx="86" cy="87" rx="2.2" ry="4" fill="#0B1A22"/>
+  <ellipse cx="98" cy="87" rx="2.2" ry="4" fill="#0B1A22"/>
+  <!-- блик -->
+  <circle cx="86" cy="79" r="2.4" fill="#FFFFFF" opacity="0.9"/>
+</svg>

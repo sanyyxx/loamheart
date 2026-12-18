@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73df1def65f3f497f9e97f219c687a1d, type: 3}
+  m_Name: slam
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEvent
+  clips:
+  - {fileID: 8300000, guid: 29cc7eb4d7b0d4c01b3a3d49c2c1f48c, type: 3}
+  - {fileID: 8300000, guid: ee10e1ec7581e4371abe5b75b7c28ec5, type: 3}
+  - {fileID: 8300000, guid: 422322c7c10234178a9e237837ab7693, type: 3}
+  - {fileID: 8300000, guid: e4434abfb596a4593b9c2a44d489841c, type: 3}
+  volume: 1
+  pitch: {x: 0.95, y: 1.05}
+  minInterval: 0.1

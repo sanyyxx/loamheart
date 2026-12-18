@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 130" width="200" height="130">
+  <!-- Корнеед: сгорбленный зверь из коры с мхом на спине. Смотрит вправо. -->
+  <defs>
+    <radialGradient id="eye" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#E2C8FF"/>
+      <stop offset="1" stop-color="#B58AF0"/>
+    </radialGradient>
+    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#C9A0FF" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#C9A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4C403C"/>
+      <stop offset="1" stop-color="#2B2422"/>
+    </linearGradient>
+  </defs>
+
+  <!-- задние ноги-корни -->
+  <g stroke="#0B0F14" stroke-width="3" stroke-linejoin="round" fill="#2B2422">
+    <path d="M40 92 C 34 104, 28 114, 20 124 L 34 124 C 40 114, 48 106, 54 98 Z"/>
+    <path d="M62 96 C 60 106, 58 116, 54 124 L 66 124 C 70 114, 74 106, 76 98 Z"/>
+  </g>
+
+  <!-- туловище-горб -->
+  <path d="M24 96 C 18 70, 40 34, 86 28 C 128 22, 160 44, 168 70 C 172 84, 166 96, 150 100 C 120 108, 60 108, 24 96 Z"
+        fill="url(#bark)" stroke="#0B0F14" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- трещины коры -->
+  <g stroke="#1A1514" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M50 64 C 56 76, 58 88, 56 100"/>
+    <path d="M80 52 C 84 66, 86 82, 84 102"/>
+    <path d="M112 50 C 114 64, 114 80, 110 100"/>
+  </g>
+
+  <!-- мох на спине -->
+  <path d="M34 62 C 40 44, 64 32, 90 30 C 116 28, 140 38, 152 54 C 140 50, 130 52, 122 48 C 112 54, 100 46, 90 50 C 80 44, 70 52, 60 48 C 52 56, 44 54, 34 62 Z"
+        fill="#45584A" stroke="#0B0F14" stroke-width="2.6" stroke-linejoin="round"/>
+  <g fill="#6E8270">
+    <circle cx="70" cy="40" r="2"/><circle cx="96" cy="36" r="2.4"/><circle cx="124" cy="42" r="1.8"/>
+  </g>
+  <!-- торчащие шипы-щепки -->
+  <g fill="#5A4A44" stroke="#0B0F14" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M78 32 L 74 12 L 88 30 Z"/>
+    <path d="M104 30 L 108 8 L 116 32 Z"/>
+    <path d="M128 38 L 140 20 L 140 44 Z"/>
+  </g>
+
+  <!-- голова, опущена к земле -->
+  <path d="M146 64 C 162 56, 186 64, 192 82 C 196 96, 186 108, 168 108 C 154 108, 144 98, 142 86 Z"
+        fill="#3A3230" stroke="#0B0F14" stroke-width="3" stroke-linejoin="round"/>
+  <!-- челюсть с щепками -->
+  <path d="M152 100 C 162 112, 180 114, 192 102" fill="none" stroke="#0B0F14" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#B9A89A" stroke="#0B0F14" stroke-width="1.4">
+    <path d="M160 104 L 162 112 L 166 105 Z"/><path d="M172 107 L 175 115 L 178 107 Z"/><path d="M184 104 L 188 111 L 189 102 Z"/>
+  </g>
+  <!-- глаз -->
+  <circle cx="178" cy="80" r="14" fill="url(#eyeGlow)"/>
+  <ellipse cx="178" cy="80" rx="6" ry="5" fill="url(#eye)" stroke="#0B0F14" stroke-width="1.6"/>
+
+  <!-- передние ноги -->
+  <g stroke="#0B0F14" stroke-width="3" stroke-linejoin="round" fill="#3A3230">
+    <path d="M120 98 C 122 108, 122 116, 118 124 L 132 124 C 134 116, 136 106, 134 98 Z"/>
+    <path d="M142 96 C 148 106, 150 116, 150 124 L 162 124 C 160 114, 158 104, 154 96 Z"/>
+  </g>
+</svg>

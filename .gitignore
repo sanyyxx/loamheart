@@ -1,0 +1,33 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.slnx
+*.userprefs
+.vs/
+.idea/
+.DS_Store
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.unityproj
+*.unitypackage
+*.app
+*.apk
+*.aab
+
+# инструменты
+__pycache__/
+*.pyc
+node_modules/
+.claude/

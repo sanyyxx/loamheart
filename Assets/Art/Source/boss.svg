@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 400" width="380" height="400">
+  <!-- Хранитель Корней: огромный пень-голем с тлеющим сердцем. Смотрит вправо. -->
+  <defs>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6A463C"/>
+      <stop offset="0.6" stop-color="#3E2824"/>
+      <stop offset="1" stop-color="#241614"/>
+    </linearGradient>
+    <radialGradient id="heart" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFF2D6"/>
+      <stop offset="0.35" stop-color="#FFB27A"/>
+      <stop offset="0.75" stop-color="#FF7A45"/>
+      <stop offset="1" stop-color="#8A2A12"/>
+    </radialGradient>
+    <radialGradient id="heartGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FF7A45" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FF7A45" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFF2D6"/>
+      <stop offset="0.6" stop-color="#FF9A5A"/>
+      <stop offset="1" stop-color="#C2441C"/>
+    </radialGradient>
+  </defs>
+
+  <!-- дальняя рука-корень -->
+  <path d="M110 150 C 70 170, 50 230, 46 300 C 44 330, 40 360, 30 390 L 70 390 C 74 360, 80 330, 86 300 C 96 240, 112 200, 140 180 Z"
+        fill="#2A1A18" stroke="#0B0F14" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#0B0F14" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M32 390 C 22 392, 12 394, 4 396"/><path d="M50 390 C 50 394, 52 396, 56 398"/>
+  </g>
+
+  <!-- ноги-пни -->
+  <g fill="#2E1E1B" stroke="#0B0F14" stroke-width="4" stroke-linejoin="round">
+    <path d="M130 320 C 126 350, 118 372, 106 396 L 172 396 C 170 372, 170 350, 172 322 Z"/>
+    <path d="M220 322 C 224 350, 226 372, 222 396 L 284 396 C 274 372, 266 350, 262 320 Z"/>
+  </g>
+
+  <!-- туловище-ствол -->
+  <path d="M104 150 C 92 100, 120 60, 190 56 C 262 52, 300 96, 292 160 C 300 220, 292 290, 262 330 C 230 352, 160 352, 128 330 C 102 300, 96 220, 104 150 Z"
+        fill="url(#trunk)" stroke="#0B0F14" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- годичные трещины -->
+  <g stroke="#1A0F0D" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M132 120 C 126 170, 128 240, 142 310"/>
+    <path d="M268 126 C 274 180, 270 250, 252 314"/>
+    <path d="M160 300 C 176 318, 214 320, 236 302"/>
+  </g>
+  <g stroke="#7E5446" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M118 140 C 116 180, 118 220, 124 260"/>
+    <path d="M150 74 C 170 66, 196 64, 220 68"/>
+  </g>
+
+  <!-- сияние и сердце в расколе -->
+  <circle cx="200" cy="210" r="90" fill="url(#heartGlow)"/>
+  <path d="M184 168 C 172 186, 170 214, 178 238 C 186 256, 214 258, 224 238 C 234 214, 230 186, 216 166 C 208 178, 196 178, 184 168 Z"
+        fill="#140A08" stroke="#0B0F14" stroke-width="3"/>
+  <ellipse cx="201" cy="212" rx="18" ry="24" fill="url(#heart)"/>
+  <!-- тлеющие прожилки от сердца -->
+  <g stroke="#FF7A45" stroke-width="2.4" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M180 236 C 168 256, 160 276, 158 300"/>
+    <path d="M222 236 C 234 254, 242 270, 246 292"/>
+    <path d="M190 168 C 182 150, 170 138, 156 130"/>
+  </g>
+
+  <!-- мох на плечах -->
+  <path d="M106 140 C 110 110, 140 86, 176 84 C 160 96, 150 104, 146 116 C 132 112, 122 126, 106 140 Z"
+        fill="#4A5446" stroke="#0B0F14" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M290 146 C 290 112, 262 90, 232 86 C 248 98, 256 108, 258 120 C 272 116, 282 128, 290 146 Z"
+        fill="#4A5446" stroke="#0B0F14" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- голова-маска из коры -->
+  <path d="M168 40 C 172 18, 236 14, 246 38 C 254 58, 252 86, 238 100 C 224 110, 186 110, 172 98 C 160 86, 160 60, 168 40 Z"
+        fill="#5A3C33" stroke="#0B0F14" stroke-width="4" stroke-linejoin="round"/>
+  <!-- корона из обломанных ветвей -->
+  <g fill="#3A2622" stroke="#0B0F14" stroke-width="3.4" stroke-linejoin="round">
+    <path d="M176 34 L 160 4 L 170 6 L 178 22 L 184 0 L 192 2 L 190 30 Z"/>
+    <path d="M222 28 L 230 2 L 238 4 L 236 18 L 252 6 L 256 12 L 240 36 Z"/>
+    <path d="M200 26 L 204 8 L 212 10 L 210 28 Z"/>
+  </g>
+  <!-- глаза-угли -->
+  <!-- тяжёлые надбровья -->
+  <path d="M176 56 C 188 52, 202 58, 212 66" stroke="#2A1A16" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M250 54 C 238 52, 226 58, 218 66" stroke="#2A1A16" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M182 62 C 194 64, 204 68, 210 74 C 198 76, 188 72, 182 62 Z" fill="url(#ember)" stroke="#0B0F14" stroke-width="2"/>
+  <path d="M246 62 C 234 64, 224 68, 220 74 C 232 76, 242 72, 246 62 Z" fill="url(#ember)" stroke="#0B0F14" stroke-width="2"/>
+  <!-- пасть-трещина, внутри тлеет -->
+  <path d="M184 86 L 194 98 L 202 88 L 212 102 L 220 88 L 228 98 L 240 84 C 232 104, 192 106, 184 86 Z"
+        fill="#C2441C" stroke="#0B0F14" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- ближняя рука-корень, тянется к земле -->
+  <path d="M268 150 C 316 166, 340 220, 344 290 C 346 330, 352 362, 364 390 L 320 390 C 316 360, 310 330, 306 296 C 300 240, 286 204, 258 184 Z"
+        fill="#4A302A" stroke="#0B0F14" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M300 190 C 316 220, 324 260, 326 300" stroke="#6E4A3E" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <g stroke="#0B0F14" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M326 390 C 318 394, 306 396, 296 398"/><path d="M348 390 C 356 394, 366 396, 376 396"/><path d="M338 390 L 340 398"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: boss_shoot
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: c69d0d0cfc7644a99a95ed22f4e992ed, type: 3}
+  - {fileID: 21300000, guid: 33e8c97e22a814baaa2f621997a41ad3, type: 3}
+  - {fileID: 21300000, guid: a3499311e6d1948d4ac44340fbe70c5c, type: 3}
+  - {fileID: 21300000, guid: 5d3b93ee8b7e94f9096ab59b831e8844, type: 3}
+  - {fileID: 21300000, guid: 613cea319de894daaaf82519c85aa300, type: 3}
+  - {fileID: 21300000, guid: 6ccaf3d8003f848ac8a720782fab4055, type: 3}
+  - {fileID: 21300000, guid: a482549aa297e48a6bf5fa4206ce6de6, type: 3}
+  - {fileID: 21300000, guid: 2853547dd991140f5ada88f77b9befd8, type: 3}
+  fps: 24
+  loop: 0

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: wall_jump
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: ceea0975670794ee0bada7776c4dee5d, type: 3}
+  - {fileID: 21300000, guid: fbe7d17b88cb546998ec3bad916253ad, type: 3}
+  - {fileID: 21300000, guid: 2e5c70f5b8d654cc098da96298424d42, type: 3}
+  - {fileID: 21300000, guid: 28694f76ac72a44d2961d679a5bda864, type: 3}
+  - {fileID: 21300000, guid: ab696a874997342ad81ff954c7e498ab, type: 3}
+  - {fileID: 21300000, guid: 04d86875249c3471d956644886b2029b, type: 3}
+  - {fileID: 21300000, guid: e5ffdf48f823c4d568ceb010d24452fa, type: 3}
+  - {fileID: 21300000, guid: 54b6c11d1a381499c9d7b64154519782, type: 3}
+  fps: 30
+  loop: 0

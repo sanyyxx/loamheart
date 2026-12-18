@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: a329476c748e54101b4bdad31400e27e
+  - enabled: 1
+    path: Assets/Scenes/Room_Roots.unity
+    guid: 2ce9ae30b30f0462990a7519c26d07ec
+  - enabled: 1
+    path: Assets/Scenes/Room_Ash.unity
+    guid: 9ce871b153e8941c899ce281f5a8b53e
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

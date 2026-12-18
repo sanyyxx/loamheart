@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: flyer_chase
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: ee19d0e570c934e02857b38d8715890c, type: 3}
+  - {fileID: 21300000, guid: cfa48b04a7c1048b6814a03f280ada9d, type: 3}
+  - {fileID: 21300000, guid: ea3ffa2d2c194405ba467ed849769768, type: 3}
+  - {fileID: 21300000, guid: 6b5c0d1ed14904b60bb520b8ee8eac21, type: 3}
+  - {fileID: 21300000, guid: b81efdec4b2c74aa6b0fd3d30e6ace33, type: 3}
+  - {fileID: 21300000, guid: 3b60b9657271646149428cbf1075a1b2, type: 3}
+  - {fileID: 21300000, guid: 6d08c162691ea4c34ab005aafe93b56f, type: 3}
+  - {fileID: 21300000, guid: 458b8f66a95da4a90b82a9899462852e, type: 3}
+  - {fileID: 21300000, guid: b422ddb57fd3143d9a4fbfff101b510b, type: 3}
+  - {fileID: 21300000, guid: 96ee02dfc956c4005b71f7c639e16c09, type: 3}
+  - {fileID: 21300000, guid: 88737373c6eb54ccca4404742b1693aa, type: 3}
+  - {fileID: 21300000, guid: 2c3f7556ebbab4129923f9883600021d, type: 3}
+  - {fileID: 21300000, guid: 157ac4193183248e29db5d798096345e, type: 3}
+  - {fileID: 21300000, guid: 144a40f185ec84e5f84ea121a59ef287, type: 3}
+  - {fileID: 21300000, guid: 705bf8e33764147dca75c7e8d71a05a4, type: 3}
+  - {fileID: 21300000, guid: 1b1199b9c036542d090d65941bad0324, type: 3}
+  fps: 22
+  loop: 1

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: shooter_death
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: e237ddac035144853baf106b0f46a453, type: 3}
+  - {fileID: 21300000, guid: ecaffaaa97f394eaf811eb4b9fb0e1c4, type: 3}
+  - {fileID: 21300000, guid: 7f28b0b336c2941ebbdc353778eef827, type: 3}
+  - {fileID: 21300000, guid: 416fc9e624df144478aa077450e0596b, type: 3}
+  - {fileID: 21300000, guid: 87469355b28d941cbbb2ea0e43962e72, type: 3}
+  - {fileID: 21300000, guid: 8ca30ee669f7b419988073b4514b31e6, type: 3}
+  - {fileID: 21300000, guid: ef22f9297f8624e3ebf6d1dda30200b0, type: 3}
+  - {fileID: 21300000, guid: 85d0d4b5d9932450eb513ba0f26d1404, type: 3}
+  - {fileID: 21300000, guid: 8999cfe64aa48422ca777a75d090e029, type: 3}
+  - {fileID: 21300000, guid: 8ce6dc592b0e7439b8aa2fa5356a8464, type: 3}
+  - {fileID: 21300000, guid: cc2d9e5e1e72547a58b3df47a238dd27, type: 3}
+  - {fileID: 21300000, guid: a972b7880b541452ab25c56eb61f9277, type: 3}
+  - {fileID: 21300000, guid: 3e8244e3850ce4465bda295fa50be219, type: 3}
+  - {fileID: 21300000, guid: a5a6726abe95f4281b5b2eaaabd59f41, type: 3}
+  - {fileID: 21300000, guid: 6dc1351f386ae44b88e71bc0a03b061b, type: 3}
+  - {fileID: 21300000, guid: 60c598169e8344529bb88d060e044868, type: 3}
+  - {fileID: 21300000, guid: 0841974909b1748faafd2bf6755f95f6, type: 3}
+  - {fileID: 21300000, guid: 1d537bb66088646a6a5bb69b6201094c, type: 3}
+  - {fileID: 21300000, guid: f1387f9ee9a4d4386a2e2a04eaffd50f, type: 3}
+  - {fileID: 21300000, guid: 169ef1184b1c44b74a7a03b9a35a58a6, type: 3}
+  fps: 20
+  loop: 0

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73df1def65f3f497f9e97f219c687a1d, type: 3}
+  m_Name: hit
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEvent
+  clips:
+  - {fileID: 8300000, guid: 23adbd91d9bf04de9b943b44898e8cbc, type: 3}
+  - {fileID: 8300000, guid: bdb5fa4c6460a4289b17acb8bd8cb353, type: 3}
+  - {fileID: 8300000, guid: 7e281f99ecc9f40aaa8bfaf54fda98e7, type: 3}
+  - {fileID: 8300000, guid: fab598cd91a244feda43f28e77a20e77, type: 3}
+  volume: 0.85
+  pitch: {x: 0.92, y: 1.08}
+  minInterval: 0.04

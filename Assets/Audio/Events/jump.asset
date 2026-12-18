@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73df1def65f3f497f9e97f219c687a1d, type: 3}
+  m_Name: jump
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEvent
+  clips:
+  - {fileID: 8300000, guid: 0f0159db422fa4bcb945821b4bbd76cd, type: 3}
+  - {fileID: 8300000, guid: f35c779457eef4b6d817c7db2bff5edd, type: 3}
+  - {fileID: 8300000, guid: 3b4c7d13dbc3e43cf96ad725235eefd0, type: 3}
+  - {fileID: 8300000, guid: 7d214444f7a1f4bdfbb409da6cb020f8, type: 3}
+  volume: 0.45
+  pitch: {x: 1, y: 1.15}
+  minInterval: 0.05

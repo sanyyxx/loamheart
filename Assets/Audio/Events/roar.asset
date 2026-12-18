@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73df1def65f3f497f9e97f219c687a1d, type: 3}
+  m_Name: roar
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEvent
+  clips:
+  - {fileID: 8300000, guid: a0e33f6eb27904c4785e4f62e7bab558, type: 3}
+  - {fileID: 8300000, guid: 470a00e9ebe6440108dd0c69f4aad2bf, type: 3}
+  volume: 1
+  pitch: {x: 0.97, y: 1.03}
+  minInterval: 0.5

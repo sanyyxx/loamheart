@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: walker_walk
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: 2ae55d9fdfa54404ea1064c5256ee8c0, type: 3}
+  - {fileID: 21300000, guid: 4a2838e37d6ea459686fed6979ca12ac, type: 3}
+  - {fileID: 21300000, guid: a92815d6665734b17a4ceb608e2b0465, type: 3}
+  - {fileID: 21300000, guid: a490b7c0519074dafbf02e5b69e5f5fb, type: 3}
+  - {fileID: 21300000, guid: 8ca6d1961abd847fa864dcf85a246c69, type: 3}
+  - {fileID: 21300000, guid: a6f46d2d10fb3474992ddc06d0293288, type: 3}
+  - {fileID: 21300000, guid: 2e4281a83c4864651bcd6746684cabc4, type: 3}
+  - {fileID: 21300000, guid: b12eceb740f5b41d798da85607436d3f, type: 3}
+  - {fileID: 21300000, guid: f6972579924794036ab88b45a6026e63, type: 3}
+  - {fileID: 21300000, guid: 9c8b6018c9a2147199cf4d794cd59a0e, type: 3}
+  - {fileID: 21300000, guid: e3f3fb32041174f5cab42f75502e7d37, type: 3}
+  - {fileID: 21300000, guid: ba180218b679c45c6a469bb6d494581c, type: 3}
+  - {fileID: 21300000, guid: 0db7cdad55e69490ca55c271d995144b, type: 3}
+  - {fileID: 21300000, guid: a8fa69083ea1848778e168865414e3a3, type: 3}
+  - {fileID: 21300000, guid: 63ee5323d607649dc9db39fb9ecf9028, type: 3}
+  - {fileID: 21300000, guid: f401977fd20f24e90a97b52714217e3f, type: 3}
+  fps: 20
+  loop: 1

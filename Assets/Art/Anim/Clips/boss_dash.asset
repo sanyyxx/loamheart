@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: boss_dash
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: e089bd13569c74966b4bf0d1fffe1d6d, type: 3}
+  - {fileID: 21300000, guid: 85481d917229b469b96700fb4327cb66, type: 3}
+  - {fileID: 21300000, guid: fcd8608ae50b94f1aa88b3ff2c757bfd, type: 3}
+  - {fileID: 21300000, guid: 67567803c7102491c9a9659fd89795ad, type: 3}
+  - {fileID: 21300000, guid: b0e8328d3ff3d4aa6b16ff7673523f09, type: 3}
+  - {fileID: 21300000, guid: cb772117e04b74d73a71dc70bb681344, type: 3}
+  - {fileID: 21300000, guid: e484355857fb4400a8035e95c19fd316, type: 3}
+  - {fileID: 21300000, guid: 57ba61d888c2b43478bb25131e3852db, type: 3}
+  fps: 20
+  loop: 1

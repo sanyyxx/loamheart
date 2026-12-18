@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: shooter_idle
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: 6828b0a3d938c4521849d5e65f6e6173, type: 3}
+  - {fileID: 21300000, guid: e5e52b3e0f99a45129bcf95e3e70730c, type: 3}
+  - {fileID: 21300000, guid: 238b0051b17944591afd77e869ee0bf9, type: 3}
+  - {fileID: 21300000, guid: 395ecd54dd0154847b334a704b188b6a, type: 3}
+  - {fileID: 21300000, guid: 60da47be6a04f48f686a35736be3a632, type: 3}
+  - {fileID: 21300000, guid: 184afaf00c65c4e469f2c4bc65ad6953, type: 3}
+  - {fileID: 21300000, guid: c00fac1de012546d28798c161ea498cd, type: 3}
+  - {fileID: 21300000, guid: 642da2ade87144d3fab6c000bc4dfca2, type: 3}
+  - {fileID: 21300000, guid: bec08d8d8067640988d79b256adb1242, type: 3}
+  - {fileID: 21300000, guid: e514bef66738e47658264f7d8bc4453d, type: 3}
+  - {fileID: 21300000, guid: 6a054e46a127548cc8cc49ec6a08fb96, type: 3}
+  - {fileID: 21300000, guid: 79712ce847e484c7abea2b94c9923b09, type: 3}
+  - {fileID: 21300000, guid: e654a72bd00cf46869fcc8d0231112b5, type: 3}
+  - {fileID: 21300000, guid: c024acf951257440abe453a39b18cefa, type: 3}
+  - {fileID: 21300000, guid: 0c85664daad3748948ad1aeafb54abc6, type: 3}
+  - {fileID: 21300000, guid: 65e593d097aa0486fa3db4f181ef0d0a, type: 3}
+  - {fileID: 21300000, guid: 59294c7c5a6674f0984b54adcf5edcc5, type: 3}
+  - {fileID: 21300000, guid: 3dbffe77a5b4d456991906e5dc6b62cb, type: 3}
+  - {fileID: 21300000, guid: e72ee3bd7f3ed44908a269f4dd367346, type: 3}
+  - {fileID: 21300000, guid: 53a4d5f83fbc549bd9783d1e415fb7ed, type: 3}
+  - {fileID: 21300000, guid: 22dc99a0976344f8f8fd9f9f2d110700, type: 3}
+  - {fileID: 21300000, guid: 8da73288ce9fa44d7a0eeb8dd998ed2e, type: 3}
+  - {fileID: 21300000, guid: 314aa0b465fca4319aa2a353b486cd4e, type: 3}
+  - {fileID: 21300000, guid: c20b1aae7419d4aa4ad1767e8271b32b, type: 3}
+  fps: 16
+  loop: 1

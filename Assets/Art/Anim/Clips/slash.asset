@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: slash
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: 99b0aedb2d7e24961afd8773b4b52b03, type: 3}
+  - {fileID: 21300000, guid: 3671963e5d40a427eb7baaaa43f07d78, type: 3}
+  - {fileID: 21300000, guid: dab667fbc93c14ed98b560cc46e1ac87, type: 3}
+  - {fileID: 21300000, guid: e71199b4873304309b2dbbaad2f2a35a, type: 3}
+  - {fileID: 21300000, guid: ca97cb2bddaa94bdc87c56d3c609faa8, type: 3}
+  - {fileID: 21300000, guid: 4a33abe29963a4bc4bd053a055a8210c, type: 3}
+  - {fileID: 21300000, guid: 18047d8b7861f46ae99ab63517177220, type: 3}
+  - {fileID: 21300000, guid: 691d3b51cf6ca4a27863497255dfa4d0, type: 3}
+  - {fileID: 21300000, guid: abca24ad761c943d787cf5e6ff38e762, type: 3}
+  - {fileID: 21300000, guid: 934ca2e3144a948b0861832739cbee49, type: 3}
+  - {fileID: 21300000, guid: c5cdc5d646801482fa4cfc5797ea9701, type: 3}
+  fps: 30
+  loop: 0

@@ -1,0 +1,356 @@
+{
+ "clips": [
+  {
+   "name": "idle",
+   "folder": "Hero/idle",
+   "fps": 24,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "run",
+   "folder": "Hero/run",
+   "fps": 24,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "jump_start",
+   "folder": "Hero/jump_start",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "jump_rise",
+   "folder": "Hero/jump_rise",
+   "fps": 18,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "jump_apex",
+   "folder": "Hero/jump_apex",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "fall",
+   "folder": "Hero/fall",
+   "fps": 18,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "land",
+   "folder": "Hero/land",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "dash",
+   "folder": "Hero/dash",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "attack_side",
+   "folder": "Hero/attack_side",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.25
+  },
+  {
+   "name": "attack_up",
+   "folder": "Hero/attack_up",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.25
+  },
+  {
+   "name": "attack_down",
+   "folder": "Hero/attack_down",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.25
+  },
+  {
+   "name": "hurt",
+   "folder": "Hero/hurt",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "heal",
+   "folder": "Hero/heal",
+   "fps": 24,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "death",
+   "folder": "Hero/death",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "slash",
+   "folder": "Slash",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.16923076923076924,
+   "pivotY": 0.5
+  },
+  {
+   "name": "walker_idle",
+   "folder": "Walker/idle",
+   "fps": 18,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.08888888888888889
+  },
+  {
+   "name": "walker_walk",
+   "folder": "Walker/walk",
+   "fps": 20,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.08888888888888889
+  },
+  {
+   "name": "walker_alert",
+   "folder": "Walker/alert",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.08888888888888889
+  },
+  {
+   "name": "walker_hurt",
+   "folder": "Walker/hurt",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.08888888888888889
+  },
+  {
+   "name": "walker_death",
+   "folder": "Walker/death",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.08888888888888889
+  },
+  {
+   "name": "flyer_idle",
+   "folder": "Flyer/idle",
+   "fps": 18,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.5
+  },
+  {
+   "name": "flyer_chase",
+   "folder": "Flyer/chase",
+   "fps": 22,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.5
+  },
+  {
+   "name": "flyer_hurt",
+   "folder": "Flyer/hurt",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.5
+  },
+  {
+   "name": "flyer_death",
+   "folder": "Flyer/death",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.5
+  },
+  {
+   "name": "shooter_idle",
+   "folder": "Shooter/idle",
+   "fps": 16,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.06666666666666667
+  },
+  {
+   "name": "shooter_windup",
+   "folder": "Shooter/windup",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.06666666666666667
+  },
+  {
+   "name": "shooter_shoot",
+   "folder": "Shooter/shoot",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.06666666666666667
+  },
+  {
+   "name": "shooter_hurt",
+   "folder": "Shooter/hurt",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.06666666666666667
+  },
+  {
+   "name": "shooter_death",
+   "folder": "Shooter/death",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.06666666666666667
+  },
+  {
+   "name": "boss_idle",
+   "folder": "Boss/idle",
+   "fps": 16,
+   "loop": true,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_roar",
+   "folder": "Boss/roar",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_dash_windup",
+   "folder": "Boss/dash_windup",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_dash",
+   "folder": "Boss/dash",
+   "fps": 20,
+   "loop": true,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_jump_windup",
+   "folder": "Boss/jump_windup",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_jump",
+   "folder": "Boss/jump",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_land",
+   "folder": "Boss/land",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_volley_windup",
+   "folder": "Boss/volley_windup",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_shoot",
+   "folder": "Boss/shoot",
+   "fps": 24,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "boss_death",
+   "folder": "Boss/death",
+   "fps": 20,
+   "loop": false,
+   "pivotX": 0.5125,
+   "pivotY": 0.029787234042553193
+  },
+  {
+   "name": "wall_slide",
+   "folder": "Hero/wall_slide",
+   "fps": 18,
+   "loop": true,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "wall_jump",
+   "folder": "Hero/wall_jump",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.16666666666666663
+  },
+  {
+   "name": "attack_side2",
+   "folder": "Hero/attack_side2",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.25
+  },
+  {
+   "name": "slash_alt",
+   "folder": "SlashAlt",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.16923076923076924,
+   "pivotY": 0.5
+  },
+  {
+   "name": "hit",
+   "folder": "Hit",
+   "fps": 30,
+   "loop": false,
+   "pivotX": 0.5,
+   "pivotY": 0.5
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: fall
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: 9645e06b5d0714733bb3150f508fdc7a, type: 3}
+  - {fileID: 21300000, guid: 7414cada980e8448780787f0e3db7e68, type: 3}
+  - {fileID: 21300000, guid: 95ecaf27571a14931954527c622e2ce8, type: 3}
+  - {fileID: 21300000, guid: 242c7aad7ef014952b6923fdf570b983, type: 3}
+  - {fileID: 21300000, guid: 52994a6e39e0f4822adadc559935ecee, type: 3}
+  - {fileID: 21300000, guid: 1d76879dc5ae142a396752d4a001b28e, type: 3}
+  - {fileID: 21300000, guid: 4dfa9f24c87ff463fb3048d199a9091e, type: 3}
+  - {fileID: 21300000, guid: 7e524ce876913434390092cb65a00126, type: 3}
+  fps: 18
+  loop: 1

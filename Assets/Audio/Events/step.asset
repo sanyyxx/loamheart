@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73df1def65f3f497f9e97f219c687a1d, type: 3}
+  m_Name: step
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEvent
+  clips:
+  - {fileID: 8300000, guid: c5421cb68274140cebc1e9c07daabd82, type: 3}
+  - {fileID: 8300000, guid: bafb2aaaabed945bd86fff1e003fe99e, type: 3}
+  - {fileID: 8300000, guid: a30f79183a1c0413f9bf1329f2736a12, type: 3}
+  - {fileID: 8300000, guid: 2fbcda774509c41ce9e6ef2890d66b76, type: 3}
+  - {fileID: 8300000, guid: a060db8684c2347e98bcc1fd6187649a, type: 3}
+  - {fileID: 8300000, guid: 8704822fd04a949309bac02808552ceb, type: 3}
+  volume: 0.32
+  pitch: {x: 0.92, y: 1.08}
+  minInterval: 0.08

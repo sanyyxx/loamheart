@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: shooter_hurt
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: 22bb568d455004520a2ed62eee7322b5, type: 3}
+  - {fileID: 21300000, guid: bc5d86a5c1a324fee95f82959189baf0, type: 3}
+  - {fileID: 21300000, guid: c4c16f3068c9f4926afdb7268a08762f, type: 3}
+  - {fileID: 21300000, guid: 6973fe49baf9c43d386f38bcd152b49d, type: 3}
+  - {fileID: 21300000, guid: f0ae04c242cd34820a2546cb6032630a, type: 3}
+  - {fileID: 21300000, guid: 527d93392977c4daf9efb27eee48dbd6, type: 3}
+  - {fileID: 21300000, guid: a942e01eb13da410aa7f491f42e08609, type: 3}
+  - {fileID: 21300000, guid: b79db5235766942ae80e29346c17787c, type: 3}
+  fps: 24
+  loop: 0

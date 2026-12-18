@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73df1def65f3f497f9e97f219c687a1d, type: 3}
+  m_Name: swing
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEvent
+  clips:
+  - {fileID: 8300000, guid: c2cd7667ae0604e9cbbf698857e065c3, type: 3}
+  - {fileID: 8300000, guid: 50c1f7b932dce42419aef18880623929, type: 3}
+  - {fileID: 8300000, guid: 78df59726f224456aa6634cbea01acd3, type: 3}
+  - {fileID: 8300000, guid: 51d863469672b4b149e1a27256b52691, type: 3}
+  - {fileID: 8300000, guid: 0ccdd6763c2934f0d896f05f047bad17, type: 3}
+  - {fileID: 8300000, guid: 7d69bf48b2a6a4026a539171209eed3b, type: 3}
+  volume: 0.7
+  pitch: {x: 0.92, y: 1.1}
+  minInterval: 0.05

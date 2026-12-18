@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce77dfd392254e89bf83687ef8e4d44, type: 3}
+  m_Name: boss_jump
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteClip
+  frames:
+  - {fileID: 21300000, guid: c11f88a12b09b41098236c6dd353f79a, type: 3}
+  - {fileID: 21300000, guid: aeab9010911504111bb4d3cb9baac1b4, type: 3}
+  - {fileID: 21300000, guid: d543b7d8e87804740961c75f49661356, type: 3}
+  - {fileID: 21300000, guid: d200397a8ae8945de85f8a7f2d55de6f, type: 3}
+  - {fileID: 21300000, guid: ae526f3b8aa8d41bfaff4aa5b81fa259, type: 3}
+  - {fileID: 21300000, guid: 676e628e2b4c0497f89a606e3419cef3, type: 3}
+  - {fileID: 21300000, guid: eddf8d27cad2e4fccbacf278719e4b63, type: 3}
+  - {fileID: 21300000, guid: 27cf788fdd9ad4688967dc3b23abf9d1, type: 3}
+  - {fileID: 21300000, guid: 6176d53852c9e4f479edfc7a15a2499b, type: 3}
+  - {fileID: 21300000, guid: c88a4a0894bd444099a9c0ca10d75254, type: 3}
+  fps: 24
+  loop: 0

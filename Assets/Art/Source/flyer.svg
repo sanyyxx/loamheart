@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 160" width="130" height="160">
+  <!-- Спороплав: парящая спора-медуза со светящимися пятнами и щупальцами. -->
+  <defs>
+    <radialGradient id="bell" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#5D6F8A"/>
+      <stop offset="1" stop-color="#2A3246"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#C9A0FF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#C9A0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#D9BDFF"/>
+      <stop offset="1" stop-color="#A57AE8"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="65" cy="58" r="58" fill="url(#glow)"/>
+
+  <!-- щупальца -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#0B0F14" stroke-width="6">
+      <path d="M40 80 C 34 100, 44 116, 36 140"/>
+      <path d="M56 84 C 54 106, 62 122, 58 152"/>
+      <path d="M74 84 C 78 104, 70 122, 76 148"/>
+      <path d="M90 80 C 98 98, 90 114, 98 136"/>
+    </g>
+    <g stroke="#4A5670" stroke-width="3">
+      <path d="M40 80 C 34 100, 44 116, 36 140"/>
+      <path d="M56 84 C 54 106, 62 122, 58 152"/>
+      <path d="M74 84 C 78 104, 70 122, 76 148"/>
+      <path d="M90 80 C 98 98, 90 114, 98 136"/>
+    </g>
+  </g>
+  <g fill="#C9A0FF">
+    <circle cx="36" cy="140" r="3"/><circle cx="58" cy="152" r="3.4"/><circle cx="76" cy="148" r="3"/><circle cx="98" cy="136" r="2.6"/>
+  </g>
+
+  <!-- колокол -->
+  <path d="M14 76 C 10 36, 36 12, 65 12 C 94 12, 120 36, 116 76 C 104 70, 96 86, 84 80 C 74 90, 60 90, 48 80 C 36 86, 26 72, 14 76 Z"
+        fill="url(#bell)" stroke="#0B0F14" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- светящиеся пятна -->
+  <circle cx="46" cy="44" r="7" fill="url(#spot)"/>
+  <circle cx="74" cy="34" r="5" fill="url(#spot)"/>
+  <circle cx="90" cy="56" r="6" fill="url(#spot)"/>
+  <circle cx="62" cy="62" r="3.6" fill="url(#spot)"/>
+  <!-- блик -->
+  <path d="M30 40 C 34 28, 44 22, 54 20" stroke="#8796B0" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>
